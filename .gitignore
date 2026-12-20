@@ -1,0 +1,10 @@
+# generated data, outputs and logs (MIMIC-derived: never commit)
+data/
+outputs/
+logs/
+results/
+__pycache__/
+*.pyc
+# secrets
+*token*
+.env

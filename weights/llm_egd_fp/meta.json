@@ -1,0 +1,31 @@
+{
+ "cfg": {
+  "use_global": true,
+  "use_gaze": true,
+  "use_anatomy": true,
+  "cot": true,
+  "rag": true,
+  "react": true,
+  "use_ref": true,
+  "use_findings": true
+ },
+ "best_val_nll": 0.3843751151735584,
+ "args": {
+  "ds": "egd",
+  "prompts": "outputs/prompts_egd_fp.jsonl",
+  "epochs": 3,
+  "lr": 0.0002,
+  "accum": 8,
+  "name": "llm_egd_fp",
+  "init": null,
+  "two_view": false,
+  "no_global": false,
+  "no_gaze_prompt": false,
+  "no_anatomy": false,
+  "no_cot": false,
+  "no_rag": false,
+  "no_react": false,
+  "no_ref": false,
+  "no_findings": false
+ }
+}

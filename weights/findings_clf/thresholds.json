@@ -1,0 +1,16 @@
+{
+ "Enlarged Cardiomediastinum": 0.1,
+ "Cardiomegaly": 0.47000000000000003,
+ "Lung Opacity": 0.22,
+ "Lung Lesion": 0.24,
+ "Edema": 0.16999999999999998,
+ "Consolidation": 0.18,
+ "Pneumonia": 0.12000000000000001,
+ "Atelectasis": 0.32,
+ "Pneumothorax": 0.19,
+ "Pleural Effusion": 0.37000000000000005,
+ "Pleural Other": 0.15,
+ "Fracture": 0.24,
+ "Support Devices": 0.29000000000000004,
+ "No Finding": 0.26
+}
